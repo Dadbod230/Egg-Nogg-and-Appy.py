@@ -6,7 +6,11 @@
 
 *For curious minds from 8 to 88.*
 
-**[Read or download the free illustrated workbook](Egg_Nogg_and_Appy_Illustrated_A_Nay.pdf)**
+[![Book cover](cover.svg)](Egg_Nogg_and_Appy_Covered_A_Nay.pdf)
+
+**[Read or download the free illustrated workbook — with cover](Egg_Nogg_and_Appy_Covered_A_Nay.pdf)**
+
+[Original illustrated edition (preserved)](Egg_Nogg_and_Appy_Illustrated_A_Nay.pdf)
 
 ## How It All Began
 
