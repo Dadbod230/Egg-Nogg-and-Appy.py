@@ -1,10 +1,12 @@
-Egg-Nogg & Appy.py
+# Egg-Nogg & Appy.py
 
 ### A Modular Approach to Eco-Engineering
 
 **By A. Nay | First Edition — Christmas 2026**
 
 *For curious minds from 8 to 88.*
+
+**[Read or download the free illustrated workbook](Egg_Nogg_and_Appy_Illustrated_A_Nay.pdf)**
 
 ## How It All Began
 
@@ -58,7 +60,7 @@ The following companion projects reflect the principles explored throughout the 
 | [StoryChest](https://github.com/Dadbod230/StoryChest) | Preserve family stories and memories. |
 | [HomeKeeper](https://github.com/Dadbod230/HomeKeeper) | Organize household assets and maintenance. |
 | [StudyPocket](https://github.com/Dadbod230/StudyPocket) | Encourage independent learning and education. |
-| ELF-EX | Explore digital package tracking and verification. |
+| [ELF-EX](https://github.com/Dadbod230/ELF-EX) | Explore digital package tracking and verification. |
 
 Each project represents an opportunity to explore, learn and build upon an idea.
 
@@ -88,8 +90,8 @@ And most importantly, ask yourself:
 
 Copyright © 2026 A. Nay.
 
-The workbook is made available under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License.
+The workbook is made available under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License. See [LICENSE.md](LICENSE.md).
 
 Companion software projects are governed by their respective repository licenses.
 
-Merry Christmas, and happy exploring!ious minds from 8 to 88.
+Merry Christmas, and happy exploring!
